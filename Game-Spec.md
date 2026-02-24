@@ -42,7 +42,7 @@ Planned Upgrades include (with more to be added later):
 - Reduced stun duration when overcharging
 - Faster charge speed
 - An extra life (if the player dies in Liquid Death, it will be reset on the top visible platform)
-- Magnet — attracts Coins from a greater distance
+- Magnet - attracts Coins from a greater distance
 
 # Coins
 Coins serve as the in-game currency used to purchase Upgrades.
